@@ -1,0 +1,9 @@
+# Python specifics
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Environments
+env/
+venv/
+.venv/
